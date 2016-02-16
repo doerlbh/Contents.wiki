@@ -54,7 +54,7 @@
 ***
 
 ### Contact:
-![](https://dwa5x7aod66zk.cloudfront.net/assets/labtocat-0bb6a395e2d142d0713e3e34bff9f446.png)
+![](https://dwa5x7aod66zk.cloudfront.net/assets/labtocat-0bb6a395e2d142d0713e3e34bff9f446.png)  
 Baihan Lin  
 *Emails:* `(Work)` doerlbh@gmail.com `(Edu)`  sunnylin@uw.edu   
 *Skills:* Java, MATLAB, Perl, C/C++, R, Mathematica
