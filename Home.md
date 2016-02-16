@@ -7,26 +7,35 @@
 ### Research:
 
 * BakerLab (https://www.bakerlab.org/)   
-  - bp_solver `(original)`
-  - bp_creator `(original)`
-  - bp_wc2dm `(original)`
-  - ABEGO_solver `(original)`
+  - bp_solver `(original)` `-Java-`
+  - bp_creator `(original)` `-Java-` 
+  - bp_wc2dm `(original)` `-Java-`
+  - ABEGO_solver `(original)` `-Java-`
+  - scripts `(original)`  `-term cmd-`
 
 * OlavarriaLab  
-  - Patch_Processor1.0 `(original)`
-  - Patch_Processor2.0 `(original)` + `(ImageJ)`
-  - Analysis `(original)`
+  - Patch_Processor1.0 `(original)` `-Java-`
+  - Patch_Processor2.0 `(original)` + `(ImageJ)` `-Java-` 
+  - Analysis `(original)` `-Java-`
   
 * TengLab  
-  - Matrix_solver `(original)`
-  - Influenza_Model `(original)`
-  - Ebola_Model `(original)`
+  - Matrix_solver `(original)`  `-Java-`
+  - Influenza_Model `(original)` `-MATLAB-`
+  - Ebola_Model `(original)` `-MATLAB-`
+  - PCA `(original)` `-R-`
+  - scripts `(original)`  `-term cmd-`
   
 * BGI (http://www.genomics.cn)
-  - stat
+  - Short_stat `(original)`  `-Perl-`
+  - long_stat `(original)`  `-Perl-`
+  - scripts `(original)`  `-term cmd-`
   
 * Indie  
-  - Rika_Model `(original)`
+  - Rika_Model `(original)` `-MATLAB-`
+  - nextflu `(modify)` (from blab, investigate how it work)
+  
+* Old  
+  - Hospital_Management `(original)` `-C-`
 
 ### Engineering:
 * 3DPrint
@@ -49,7 +58,7 @@
 ### Life:
 * ElseBand `(original)` [FB_page](https://www.facebook.com/elseband) [Youtube](www.youtube.com/user/elsemusicband)
 * doerlbh.github.io `(original)`  
-* Life-Time-Tracker `(clone)`(forked from zhangmhao)
+* Life-Time-Tracker `(clone)` (forked from zhangmhao)
 
 ***
 
@@ -57,7 +66,7 @@
 ![](https://dwa5x7aod66zk.cloudfront.net/assets/labtocat-0bb6a395e2d142d0713e3e34bff9f446.png)  
 Baihan Lin  
 *Emails:* `(Work)` doerlbh@gmail.com `(Edu)`  sunnylin@uw.edu   
-*Skills:* Java, MATLAB, Perl, C/C++, R, Mathematica
+*Skills:* Java, MATLAB, Perl, C/C++, R, Mathematica, terminal cmd
 
 
 
